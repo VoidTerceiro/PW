@@ -1,0 +1,29 @@
+h1{
+    text-align: center;
+    margin: auto;
+}
+
+button{
+    margin: auto;
+    text-align: center;
+}
+
+
+ul button{
+    border: none;
+    border-radius: 50%;
+    width:34px;
+    height: 34px;
+}
+
+ul button:nth-child(1){
+    background-color: rgb(39, 85, 164);
+}
+
+ul button:nth-child(2){
+    background-color: rgb(173, 15, 15);
+}
+
+ul button:nth-child(3){
+    background-color: rgb(5, 142, 82);
+}
